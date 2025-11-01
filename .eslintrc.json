@@ -1,0 +1,16 @@
+{
+  "extends": ["google", "prettier"],
+  "plugins": ["prettier"],
+  "env": {
+    "node": true,
+    "es2021": true
+  },
+  "parserOptions": {
+    "ecmaVersion": "latest"
+  },
+  "rules": {
+    "prettier/prettier": "error",
+    "no-console": "off",
+    "require-jsdoc": "off"
+  }
+}
